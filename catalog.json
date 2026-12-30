@@ -1,0 +1,82 @@
+{
+  "title": "影像作品集",
+  "works": [
+    {
+      "id": "doubt",
+      "title": "蚀心入魔·疑",
+      "category": "国风动画",
+      "language": "中文",
+      "duration": 462,
+      "width": 1280,
+      "height": 720,
+      "description": "从吕伯奢家的一阵磨刀声，到华佗提出的治病之法，曹操总能听见弦外之音。当往事一幕幕重演，疑心也渐渐有了魔相。",
+      "process": []
+    },
+    {
+      "id": "honeyguide",
+      "title": "谁教它给人带路",
+      "category": "科普动画",
+      "language": "中文",
+      "duration": 684,
+      "width": 1280,
+      "height": 720,
+      "description": "采蜜人发出一声暗号，大响蜜鴷便在林间带路。可这只小鸟从小就在别的鸟巢里长大，究竟是谁教它听懂了人的呼唤？",
+      "process": []
+    },
+    {
+      "id": "antique",
+      "title": "古董",
+      "category": "AI 短剧",
+      "language": "中文",
+      "duration": 165,
+      "width": 854,
+      "height": 480,
+      "description": "为应付催债，青年正要签下二叔递来的四百万协议。笔尖刚落到纸上，古画里的青衣女子忽然看向了他。",
+      "process": []
+    },
+    {
+      "id": "english",
+      "title": "监狱大厨",
+      "category": "AI 短剧",
+      "language": "英语",
+      "duration": 144,
+      "width": 480,
+      "height": 854,
+      "description": "蒙冤入狱的文森特被要求给两千名死囚做饭。厨房里突然亮起一块蓝色面板，囚犯们对这顿饭的评价，关系到他能否活下去。",
+      "process": []
+    },
+    {
+      "id": "spanish",
+      "title": "家庭旅行",
+      "category": "AI 短剧",
+      "language": "西班牙语",
+      "duration": 86,
+      "width": 480,
+      "height": 854,
+      "description": "全家出发去旅行，车上却偏偏少了他的座位。等他独自赶到机场，接过行李的家人又把一串车钥匙递到他面前。",
+      "process": []
+    },
+    {
+      "id": "water",
+      "title": "疯狂水世界",
+      "category": "游戏推广",
+      "language": "中文",
+      "duration": 34,
+      "width": 720,
+      "height": 1280,
+      "description": "男人从海里钓上一台海水过滤器，满心以为能换一晚总统套房。回收站里却有人告诉他，眼下最值钱的是电鳗发电机。",
+      "process": []
+    },
+    {
+      "id": "room",
+      "title": "DIY Room",
+      "category": "游戏推广",
+      "language": "英文界面",
+      "duration": 29,
+      "width": 720,
+      "height": 1280,
+      "description": "直升机吊来的木箱砸穿屋顶，锅碗和蔬果撒满厨房。跟着屏幕上的小手，在一桌杂物里找出清单上的物品。",
+      "process": []
+    }
+  ]
+}

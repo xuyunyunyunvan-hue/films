@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101113">
+  <meta name="description" content="观看国风动画、自然科普、AI 短剧和游戏推广作品，了解每部影片的故事和制作过程。">
+  <meta property="og:title" content="影像作品集">
+  <meta property="og:description" content="国风动画 · 自然科普 · AI 短剧 · 游戏推广">
+  <meta property="og:image" content="https://xuyunyunyunvan-hue.github.io/films/covers/hero-doubt.webp">
+  <meta property="og:type" content="website">
+  <meta name="robots" content="noindex, nofollow">
+  <title>影像作品集</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="./"><img src="mark.svg" width="37" height="36" alt=""><span>影像作品集</span></a>
+      <div class="tools">
+        <button id="liked" aria-label="我的收藏" aria-pressed="false"></button>
+        <button id="share" class="glass"></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div id="status" role="status" class="wrap">
+      <noscript>请在浏览器中启用 JavaScript 后观看作品。</noscript>
+    </div>
+    <div id="home" hidden>
+      <section id="hero" aria-label="精选作品" aria-roledescription="轮播">
+        <div id="art"></div>
+        <div class="wrap stage">
+          <div id="feature" aria-live="polite" aria-atomic="true"></div>
+          <div id="carousel" aria-label="切换精选作品"></div>
+        </div>
+      </section>
+      <section id="library" class="wrap" aria-labelledby="libTitle">
+        <div class="heading">
+          <h2 id="libTitle">作品库<span id="count"></span></h2>
+          <div id="filters" role="group" aria-label="作品分类"></div>
+        </div>
+        <div id="grid"></div>
+        <div id="empty" hidden></div>
+      </section>
+    </div>
+    <article class="wrap" id="detail" hidden></article>
+  </main>
+  <dialog id="viewer" aria-label="制作过程大图">
+    <div id="photo"></div>
+    <div id="photoTools"></div>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>
