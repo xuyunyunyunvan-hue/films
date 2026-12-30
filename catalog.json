@@ -2,6 +2,26 @@
   "title": "影像作品集",
   "works": [
     {
+      "id": "moshi-shenwen-1",
+      "title": "末世神纹 · 第1集",
+      "category": "AI 短剧",
+      "language": "英语",
+      "duration": 111,
+      "width": 720,
+      "height": 1280,
+      "description": "重回血月降临前二十天，利亚姆抵押家产，带着诺亚和克洛伊走进地下纹身店。只有他知道，末日来临时，身上的神纹能救他们一命。",
+      "process": [
+        {
+          "src": "process/moshi-shenwen-1/cd60efc09f3610d0c18c5a22e1f6fdaf.webp",
+          "caption": "分镜生成｜在爆米花中设置角色参考和场景提示词，预览三人走进纹身店的镜头。"
+        },
+        {
+          "src": "process/moshi-shenwen-1/485fdf4bab93e88e2c006799018e71a0.webp",
+          "caption": "后期剪辑｜在剪映中编排镜头，沿时间轴对齐画面、声音和英文字幕。"
+        }
+      ]
+    },
+    {
       "id": "english",
       "title": "监狱大厨",
       "category": "AI 短剧",
@@ -10,17 +30,6 @@
       "width": 480,
       "height": 854,
       "description": "蒙冤入狱的文森特被要求给两千名死囚做饭。厨房里突然亮起一块蓝色面板，囚犯们对这顿饭的评价，关系到他能否活下去。",
-      "process": []
-    },
-    {
-      "id": "spanish",
-      "title": "家庭旅行",
-      "category": "AI 短剧",
-      "language": "西班牙语",
-      "duration": 86,
-      "width": 480,
-      "height": 854,
-      "description": "全家出发去旅行，车上却偏偏少了他的座位。等他独自赶到机场，接过行李的家人又把一串车钥匙递到他面前。",
       "process": []
     },
     {
@@ -33,6 +42,28 @@
       "width": 1280,
       "height": 720,
       "description": "从吕伯奢家的一阵磨刀声，到华佗提出的治病之法，曹操总能听见弦外之音。当往事一幕幕重演，疑心也渐渐有了魔相。",
+      "process": []
+    },
+    {
+      "id": "manhuang-es-1",
+      "title": "蛮荒（西班牙语） · 第1集",
+      "category": "AI 短剧",
+      "language": "西班牙语",
+      "duration": 84,
+      "width": 720,
+      "height": 1280,
+      "description": "一个披着兽皮的女孩闯进餐馆，趴在柜台上讨水喝。年轻人递给她一瓶可乐，刚拿起开瓶器，女孩就拔出了一把骨刀。",
+      "process": []
+    },
+    {
+      "id": "spanish",
+      "title": "赘婿（西班牙语）",
+      "category": "AI 短剧",
+      "language": "西班牙语",
+      "duration": 86,
+      "width": 480,
+      "height": 854,
+      "description": "全家出发去旅行，车上却偏偏少了他的座位。等他独自赶到机场，接过行李的家人又把一串车钥匙递到他面前。",
       "process": []
     },
     {
@@ -80,37 +111,6 @@
       "height": 1280,
       "description": "直升机吊来的木箱砸穿屋顶，锅碗和蔬果撒满厨房。跟着屏幕上的小手，在一桌杂物里找出清单上的物品。",
       "process": []
-    },
-    {
-      "id": "manhuang-es-1",
-      "title": "蛮荒 · 第1集",
-      "category": "AI 短剧",
-      "language": "西班牙语",
-      "duration": 84,
-      "width": 720,
-      "height": 1280,
-      "description": "一个披着兽皮的女孩闯进餐馆，趴在柜台上讨水喝。年轻人递给她一瓶可乐，刚拿起开瓶器，女孩就拔出了一把骨刀。",
-      "process": []
-    },
-    {
-      "id": "moshi-shenwen-1",
-      "title": "末世神纹 · 第1集",
-      "category": "AI 短剧",
-      "language": "英语",
-      "duration": 111,
-      "width": 720,
-      "height": 1280,
-      "description": "重回血月降临前二十天，利亚姆抵押家产，带着诺亚和克洛伊走进地下纹身店。只有他知道，末日来临时，身上的神纹能救他们一命。",
-      "process": [
-        {
-          "src": "process/moshi-shenwen-1/cd60efc09f3610d0c18c5a22e1f6fdaf.webp",
-          "caption": "分镜生成｜在爆米花中设置角色参考和场景提示词，预览三人走进纹身店的镜头。"
-        },
-        {
-          "src": "process/moshi-shenwen-1/485fdf4bab93e88e2c006799018e71a0.webp",
-          "caption": "后期剪辑｜在剪映中编排镜头，沿时间轴对齐画面、声音和英文字幕。"
-        }
-      ]
     }
   ]
 }
