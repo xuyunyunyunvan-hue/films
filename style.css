@@ -41,6 +41,12 @@ img {user-select:none}
 #art img {width:100%;height:100%;object-fit:cover;object-position:50% 37%;animation:enter .45s ease-out both}
 #art .honeyguide {object-position:50% 35%}
 #art .antique {width:75%;margin-left:auto;object-position:50% 26%}
+#art img.soft {position:absolute;inset:0;filter:blur(32px) brightness(.56);transform:scale(1.15)}
+#art img.tall {position:absolute;inset:0 0 0 auto;width:56%;object-position:50% 38%;mask-image:linear-gradient(90deg,transparent,#000 28%)}
+#art .tall.english {object-position:50% 14%}
+#art .tall.spanish {object-position:50% 12%}
+#art .tall.water {object-position:50% 25%}
+#art .tall.room {object-position:50% 55%}
 #art:after {content:"";background:linear-gradient(0deg,var(--bg) 0%,rgba(16,17,19,.8) 7%,transparent 30%),linear-gradient(90deg,rgba(12,13,15,.98),rgba(12,13,15,.89) 21%,rgba(12,13,15,.62) 38%,rgba(12,13,15,.08) 66%,rgba(12,13,15,.02)),linear-gradient(180deg,rgba(8,8,12,.74),transparent 29%)}
 @keyframes enter {from{opacity:.3}to{opacity:1}}
 .stage {position:relative;min-height:clamp(480px,38vw,625px);padding:126px 0 65px;display:flex;align-items:center}
@@ -188,6 +194,8 @@ body:has(dialog[open]) {overflow:hidden}
   #hero {--height:clamp(268px,68vw,380px)}
   #art {height:var(--height)}
   #art img,#art .antique {width:100%;object-position:77% 32%}
+  #art img.tall {width:100%;mask-image:none}
+  #art img.soft {display:none}
   #art .doubt,#art .honeyguide {transform:none}
   #art:after {background:linear-gradient(0deg,var(--bg) 13%,rgba(16,17,19,.7) 21%,transparent 46%),linear-gradient(180deg,rgba(7,7,10,.74),transparent 36%),linear-gradient(90deg,#0d0d124d,transparent 75%)}
   .stage {padding:calc(var(--height) - 54px) 0 12px;min-height:0}

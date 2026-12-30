@@ -36,7 +36,7 @@ function btn(cls,label,symbol,action,iconOnly=false) {
   return el
 }
 const time = s => [Math.floor(s/60),Math.floor(s%60)].map(n=>String(n).padStart(2,'0')).join(':')
-const art = (w,hero=false) => 'covers/'+(hero?'hero-':'')+w.id+'.webp'
+const art = (w,hero=false) => 'covers/'+(hero && w.wideCover?'hero-':'')+w.id+'.webp'
 const portrait = w => w.height > w.width
 let catalog, works, feature = 0, filter = '全部', onlyLikes = false, current = null
 let timer, lastScroll = 0, lastFocus, photoIndex = 0
@@ -92,7 +92,14 @@ function switchFeature(idx) {
   image.fetchPriority='high'
   image.alt = ''
   image.src = art(work,true)
-  $('#art').replaceChildren(image)
+  if (portrait(work) && !work.wideCover) {
+    const background = image.cloneNode()
+    background.className = 'soft'
+    image.classList.add('tall')
+    $('#art').replaceChildren(background,image)
+  } else {
+    $('#art').replaceChildren(image)
+  }
   const info = make('div','kicker')
   const label = make('strong')
   label.append(icon('film'),'精选作品')

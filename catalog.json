@@ -3,6 +3,7 @@
   "works": [
     {
       "id": "doubt",
+      "wideCover": true,
       "title": "蚀心入魔·疑",
       "category": "国风动画",
       "language": "中文",
@@ -14,6 +15,7 @@
     },
     {
       "id": "honeyguide",
+      "wideCover": true,
       "title": "谁教它给人带路",
       "category": "科普动画",
       "language": "中文",
@@ -25,6 +27,7 @@
     },
     {
       "id": "antique",
+      "wideCover": true,
       "title": "古董",
       "category": "AI 短剧",
       "language": "中文",
