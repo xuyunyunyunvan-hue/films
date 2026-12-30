@@ -47,6 +47,8 @@ img {user-select:none}
 #art .tall.spanish {object-position:50% 12%}
 #art .tall.water {object-position:50% 25%}
 #art .tall.room {object-position:50% 55%}
+#art .tall.manhuang-es-1,.poster img.manhuang-es-1 {object-position:50% 27%}
+#art .tall.moshi-shenwen-1,.poster img.moshi-shenwen-1 {object-position:50% 17%}
 #art:after {content:"";background:linear-gradient(0deg,var(--bg) 0%,rgba(16,17,19,.8) 7%,transparent 30%),linear-gradient(90deg,rgba(12,13,15,.98),rgba(12,13,15,.89) 21%,rgba(12,13,15,.62) 38%,rgba(12,13,15,.08) 66%,rgba(12,13,15,.02)),linear-gradient(180deg,rgba(8,8,12,.74),transparent 29%)}
 @keyframes enter {from{opacity:.3}to{opacity:1}}
 .stage {position:relative;min-height:clamp(480px,38vw,625px);padding:126px 0 65px;display:flex;align-items:center}
@@ -78,6 +80,9 @@ h1,h2,h3 {font-weight:700;text-wrap:pretty;line-height:1.32}
 #library {padding:26px 0 80px}
 #home.saved #library {padding-top:122px}
 .heading {gap:20px;margin-bottom:24px}
+.libraryTitle,.detailBar {display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap}
+.rights {display:flex;align-items:center;gap:6px;color:var(--muted);font-size:.875rem;white-space:nowrap}
+.rights svg {width:1.15em;height:1.15em;color:var(--lime)}
 h2 {font-size:1.7rem;letter-spacing:.02em;gap:12px}
 #count {font-size:.95rem;color:#cecfd4;background:#27292d;min-width:28px;border-radius:8px;padding:3px 8px;font-weight:600;text-align:center}
 #filters {gap:5px;flex-wrap:wrap;padding:4px;background:#1b1d20;border:1px solid #ffffff0e;border-radius:13px}
@@ -114,7 +119,8 @@ h3 {font-size:1.24rem}
 #empty .action {margin-top:26px}
 
 #detail {padding:100px 0 70px;max-width:1180px}
-.back {gap:5px;color:#c9cbd0;font-size:.95rem;min-height:42px;margin-bottom:14px}
+.detailBar {justify-content:space-between;margin-bottom:14px}
+.back {gap:5px;color:#c9cbd0;font-size:.95rem;min-height:42px}
 .back .icon {margin-left:-4px}
 .screen {position:relative;display:grid;place-items:center;overflow:hidden;background:#050506;aspect-ratio:16/9;max-height:72svh;margin:auto;border-radius:16px;border:1px solid #ffffff17}
 .screen video {width:100%;height:100%;position:absolute;inset:0;object-fit:contain}
@@ -182,6 +188,9 @@ body:has(dialog[open]) {overflow:hidden}
   .shots {grid-template-columns:repeat(2,minmax(0,1fr))}
   #carousel {bottom:50px}
 }
+@media(min-width:741px) and (max-width:960px){
+  #filters {flex-shrink:0}
+}
 @media(max-width:740px){
   .wrap {width:90%}
   .brand {font-size:1.16rem;gap:8px}
@@ -216,6 +225,9 @@ body:has(dialog[open]) {overflow:hidden}
   #library {padding-top:25px}
   #home.saved #library {padding-top:88px}
   .heading {flex-direction:column;align-items:start;gap:15px;margin-bottom:18px}
+  .libraryTitle {width:100%;justify-content:space-between}
+  .libraryTitle,.detailBar {column-gap:8px}
+  .rights {font-size:.8rem;gap:4px}
   #filters {width:100%;border-radius:12px;gap:2px;display:grid;grid-template-columns:auto repeat(4,1fr);text-align:center}
   #filters button {font-size:.875rem;padding:10px 4px}
   #filters button:first-child {padding:10px 12px}
@@ -224,7 +236,7 @@ body:has(dialog[open]) {overflow:hidden}
   .copy p {margin-top:8px}
   #grid {gap:18px 14px}
   #detail {padding-top:72px}
-  .back {margin-bottom:8px}
+  .detailBar {margin-bottom:8px}
   .screen {border-radius:11px}
   .vertical {display:block}
   .vertical .screen {width:auto;max-height:65svh}

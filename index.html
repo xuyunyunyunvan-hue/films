@@ -12,8 +12,8 @@
   <meta name="robots" content="noindex, nofollow">
   <title>影像作品集</title>
   <link rel="icon" href="mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=2">
-  <script src="app.js?v=2" defer></script>
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="app.js?v=3" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -39,7 +39,10 @@
       </section>
       <section id="library" class="wrap" aria-labelledby="libTitle">
         <div class="heading">
-          <h2 id="libTitle">作品库<span id="count"></span></h2>
+          <div class="libraryTitle">
+            <h2 id="libTitle">作品库<span id="count"></span></h2>
+            <p class="rights"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.8 8.8 8 11 4.2-2.2 8-6 8-11V5z"/><path d="m9 11 2 2 4-4"/></svg>未经允许，禁止传播。</p>
+          </div>
           <div id="filters" role="group" aria-label="作品分类"></div>
         </div>
         <div id="grid"></div>

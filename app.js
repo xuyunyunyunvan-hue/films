@@ -220,6 +220,8 @@ function processGallery(w){
 function renderDetail(w, play) {
   const detail=$('#detail')
   const back=btn('back',onlyLikes?'返回收藏':'返回作品库','prev',goBack)
+  const bar=make('div','detailBar')
+  bar.append(back,$('#library .rights').cloneNode(true))
   const video=make('video')
   video.controls=true
   video.playsInline=true
@@ -252,7 +254,7 @@ function renderDetail(w, play) {
   meta.append(make('span','',w.category),make('span','',w.language),format,duration)
   info.append(title,meta,make('p','description',w.description),processGallery(w))
   layout.append(media,info)
-  detail.replaceChildren(back,layout)
+  detail.replaceChildren(bar,layout)
   if (play) video.play().catch(()=>{})
 }
 function openWork(w,play) {
